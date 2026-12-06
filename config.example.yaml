@@ -1,0 +1,25 @@
+smtp:
+  host: smtp.gmail.com
+  port: 587          # 587 = STARTTLS, 465 = SSL
+
+profile:
+  full_name: "Your Name"
+  headline: "a <your role> working on <your focus>"
+  phone: ""
+  linkedin: "https://www.linkedin.com/in/your-profile"
+  github: "https://github.com/your-username"
+  target_role: "Your Target Role"
+
+resume_path: resume/Your_Resume.pdf
+contacts_csv: data/contacts.csv
+optout_file: data/optout.txt                 # one email per line; never emailed
+log_file: data/send_log.csv
+
+templates:
+  subject: templates/subject.txt
+  body: templates/body.txt
+
+sending:
+  daily_limit: 40            # keep low (30-50) to protect your Gmail reputation
+  min_delay_seconds: 45
+  max_delay_seconds: 120

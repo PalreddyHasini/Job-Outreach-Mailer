@@ -1,0 +1,14 @@
+Hi {{ first_name }},
+
+I'm {{ full_name }}, {{ headline }}. I came across {{ company or "your company" }} and I'm very interested in joining your team.{% if about_clean %} What you're building ({{ about_clean }}) really stands out to me.{% endif %}
+
+If there's an opening that fits my background, or someone I should speak with, I'd really appreciate a pointer or a referral. My resume is attached, and I'm happy to share anything else that helps.
+
+Thank you for your time.
+
+Best regards,
+{{ full_name }}
+{% if linkedin %}LinkedIn: {{ linkedin }}
+{% endif %}{% if github %}GitHub: {{ github }}
+{% endif %}{% if phone %}{{ phone }}
+{% endif %}

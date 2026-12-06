@@ -1,0 +1,18 @@
+# secrets & personal data - never commit
+.env
+config.yaml
+data/*
+!data/contacts.example.csv
+resume/*
+*.pdf
+*.xlsx
+*.xls
+*.csv
+!data/contacts.example.csv
+
+# python
+__pycache__/
+.venv/
+
+# editor
+.vscode/
